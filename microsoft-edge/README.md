@@ -5,3 +5,5 @@ This package is the stable version of the Microsoft Edge browser, based on the C
 ## Package parameters
 * `/NoDesktopIcon` - Don't add a desktop icon.
 Example: `choco install microsoft-edge --params "/NoDesktopIcon"`
+
+**NOTE**: This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly.

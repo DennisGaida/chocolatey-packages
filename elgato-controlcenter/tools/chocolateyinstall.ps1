@@ -2,8 +2,8 @@
 $ErrorActionPreference = 'Stop';
 
 # package download information
-$url64      = 'https://edge.elgato.com/egc/windows/eccw/1.9.1/Elgato.ControlCenter_1.9.1.878_x64.msi'
-$checksum64 = 'c1b776fdf785bb5ca4e0e6fec11d39582ec6ef5e6aa76ba6d0b315b03dc5a360'
+$url64      = 'https://edge.elgato.com/egc/windows/eccw/1.9.2/Elgato.ControlCenter_1.9.2.905_x64.msi'
+$checksum64 = '38f0f96b530f63117a419b56f01aa7f1149ff4df69d30843ca2c56e6044e461a'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName

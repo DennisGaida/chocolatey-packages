@@ -4,9 +4,9 @@ $url64 = 'https://downloads.affinity.studio/Affinity%20x64.exe'
 # The download URL is not version-locked (it always serves the current build), so
 # these checksums are recomputed and pinned by update.ps1 every time a new version
 # is packaged - see au_GetLatest there.
-$checksum64     = '618f7b18f99176e5492a2253af7524b7fd702dfe6044403ca227cd44fc76336d'
+$checksum64     = '3b6ddb0a36d5a168d1c3c31aadc1351805d294d83e2a78a98597103245584213'
 $checksumType64 = 'sha256'
-$checksumMsi    = '9fcd7ac6466e174e52b2f60f77f9fe54a05dfa318eb2a982a94608bff0a9b5e0'
+$checksumMsi    = '5bf5e5803e2eb76f455a074cbe958445dcda53ced784d9dacce7de82ebc1f9dc'
 
 $InstallPath = Join-Path $env:ProgramFiles 'Affinity\Affinity\Affinity.exe'
 

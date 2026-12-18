@@ -1,7 +1,7 @@
 ﻿
 $ErrorActionPreference = 'Stop';
-$url32 = 'https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/a698a0fa-ff0c-459e-9e22-f39266c1619b/MicrosoftEdgeEnterpriseX86.msi'
-$url64 = 'https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/ad1ef938-99b0-463b-be82-2374c2cccc55/MicrosoftEdgeEnterpriseX64.msi'
+$url32 = 'https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/f1e65ac1-635f-4ef3-99f9-bf683670be6e/MicrosoftEdgeEnterpriseX86.msi'
+$url64 = 'https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/9a92654b-261b-46cc-a0a1-3f7168bdf49e/MicrosoftEdgeEnterpriseX64.msi'
 
 $toolsDir = Split-Path -Parent $MyInvocation.MyCommand.Definition
 . $toolsDir\helpers.ps1
@@ -16,9 +16,9 @@ $packageArgs = @{
 
   softwareName   = 'Microsoft Edge'
 
-  checksum       = '866A8EEA6212CC9872D1A6E3296D907C2B68F2A35ED1E77F2D7589753EAAF913'
+  checksum       = '61FCE20044B7DBC1B3266E48D704AF8E12571327F6C48E0070CF16C6086DF689'
   checksumType   = 'sha256'
-  checksum64     = '6C6096D6B599BC4D1B7B4B7EADC6FF8B727C7B3F31F2C01FE153E4467B9DF261'
+  checksum64     = '72E4456828BF437F9976329FE8FD05D3C9B34F0F528F471DC12C4118827902D5'
   checksumType64 = 'sha256'
 
   silentArgs     = "{0} /qn /norestart /l*v `"$($env:TEMP)\$($packageName).$($env:chocolateyPackageVersion).MsiInstall.log`"" -f (CheckNoDestop $pp)

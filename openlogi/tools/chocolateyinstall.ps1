@@ -2,8 +2,8 @@
 $ErrorActionPreference = 'Stop';
 
 # package download information
-$url64      = 'https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-windows-x86_64.msi'
-$checksum64 = 'f6ac399e7ab2935866f09dab16258a4a519ca32678d8e1b48ab8a259d6e366e8'
+$url64      = 'https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1/OpenLogi-v0.9.1-windows-x86_64.msi'
+$checksum64 = '5be8dd69bb6004dadbab3c1ae0ce611d8ffea022e6a1fb282502e60fa39d476a'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName

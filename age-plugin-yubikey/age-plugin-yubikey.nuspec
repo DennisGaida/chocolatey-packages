@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>age-plugin-yubikey</id>
+    <version>0.6.0</version>
+    <owners>Dennis Gaida</owners>
+    <title>age-plugin-yubikey</title>
+    <authors>str4d</authors>
+    <projectUrl>https://github.com/str4d/age-plugin-yubikey</projectUrl>
+    <packageSourceUrl>https://github.com/DennisGaida/chocolatey-packages/tree/main/age-plugin-yubikey</packageSourceUrl>
+    <licenseUrl>https://github.com/str4d/age-plugin-yubikey#license</licenseUrl>
+    <projectSourceUrl>https://github.com/str4d/age-plugin-yubikey</projectSourceUrl>
+    <docsUrl>https://github.com/str4d/age-plugin-yubikey#readme</docsUrl>
+    <bugTrackerUrl>https://github.com/str4d/age-plugin-yubikey/issues</bugTrackerUrl>
+    <releaseNotes>https://github.com/str4d/age-plugin-yubikey/releases</releaseNotes>
+    <copyright>Copyright (c) str4d</copyright>
+    <tags>age-plugin-yubikey age plugin yubikey piv encryption cli rust</tags>
+    <summary>YubiKey plugin for age clients.</summary>
+    <description><![CDATA[YubiKey plugin for [age](https://age-encryption.org/) clients. It lets you generate and use age identities stored in the PIV application of a YubiKey, so private keys never leave the hardware token.
+
+## Features
+
+- Generate age identities on a YubiKey (PIV slots) with configurable PIN and touch policies
+- Encrypt to and decrypt with YubiKey-backed recipients from any age client that supports plugins
+- Works with `age` and `rage`
+
+## Notes
+
+- Requires an `age` client (e.g. `choco install age.portable`) and a YubiKey with the PIV application.
+- Run `age-plugin-yubikey --help` after installation to get started.
+
+**NOTE**: This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly.
+
+]]></description>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>powermode-tray</id>
-    <version>0.3.9</version>
+    <version>0.3.15</version>
     <owners>Dennis Gaida</owners>
     <title>powermode-tray</title>
     <authors>simosako</authors>
@@ -38,7 +38,6 @@ To keep the parameter on upgrades, enable the feature once: `choco feature enabl
 - Run `powermode-tray` after installation to start the tray icon.
 
 **NOTE**: This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly.
-
 ]]></description>
   </metadata>
   <files>

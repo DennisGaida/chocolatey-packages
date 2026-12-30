@@ -1,10 +1,10 @@
-$ErrorActionPreference = 'Stop';
+﻿$ErrorActionPreference = 'Stop';
 
 $toolsDir   = "$(Split-Path -Parent $MyInvocation.MyCommand.Definition)"
 
 # package download information
-$url64      = 'https://github.com/simosako/powermode-tray/releases/download/v0.3.9/powermode-tray-v0.3.9-windows-x86_64.zip'
-$checksum64 = 'cc025b92aee773ab8ca23a96e4147555efb415dabfacf544d815ed142f958bd8'
+$url64      = 'https://github.com/simosako/powermode-tray/releases/download/v0.3.15/powermode-tray-v0.3.15-windows-x86_64.zip'
+$checksum64 = '18a24ac61e6d76f5a5723bf91a32a59d0f4c1631785efff02070230530590bf6'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
